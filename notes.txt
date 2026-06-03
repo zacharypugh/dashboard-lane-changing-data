@@ -1,0 +1,19 @@
+Globus directory to data? /rs1/researchers/d/dchen33/Abhinav/tAV Data Shared w DC/LC Experiments/
+
+Link to data: https://app.globus.org/file-manager?origin_id=2f7f6170-8d5c-11e9-8e6a-029d279f7e24&origin_path=%2Frs1%2Fresearchers%2Fd%2Fdchen33%2FAbhinav%2F
+
+Globus app 
+    Client UUID: 466da771-2e48-4f52-ad12-b600e32dba5d
+    Client identity: 466da771-2e48-4f52-ad12-b600e32dba5d@clients.auth.globus.org
+    Secret: JGysei11ylggnITYEnkgHri15MBnqLYom73XkE596vw=
+
+"LANE_DASH_USERNAME", "lc_experiments"
+"LANE_DASH_PASSWORD", "visualizeplots"
+
+Error: Failed to build case registry -> [Errno 2] No such file or directory: 
+'Z:\\Abhinav\\Research\\Lane Changing\\Data\\NCSU LC Data\\Processed Data\\LC Experiments\\Supporting Files\\Filtered Report.xlsx'
+
+Git commands
+    git add .
+    git commit -m "comment"
+    git push
